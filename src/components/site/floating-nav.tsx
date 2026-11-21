@@ -63,7 +63,7 @@ export function FloatingNav() {
               loading="eager"
               className="size-7 rounded-md shadow-[0_0_0_3px_color-mix(in_oklab,var(--primary)_18%,transparent)]"
             />
-            SAGAR.QA
+            SAGARSANKHE.IN
           </a>
 
           <ul className="ml-auto hidden items-center gap-0.5 lg:flex">
